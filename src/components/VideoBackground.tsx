@@ -61,7 +61,7 @@ export default function VideoBackground({ src, className }: VideoBackgroundProps
         playsInline
         autoPlay
         style={{ opacity }}
-        className="h-full w-full object-cover grayscale contrast-125 transition-opacity duration-100"
+        className="h-full w-full object-cover transition-opacity duration-100"
       />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-white via-transparent to-white" />
     </div>

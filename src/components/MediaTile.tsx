@@ -9,7 +9,7 @@ const VIDEO_EXTENSIONS = ['.mp4', '.webm']
 
 export default function MediaTile({ src, alt, className, style }: MediaTileProps) {
   const isVideo = VIDEO_EXTENSIONS.some((ext) => src.toLowerCase().endsWith(ext))
-  const base = 'aspect-[9/16] flex-shrink-0 object-cover grayscale contrast-125'
+  const base = 'aspect-[9/16] flex-shrink-0 object-cover'
 
   if (isVideo) {
     return (
