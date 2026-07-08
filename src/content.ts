@@ -39,7 +39,7 @@ export const hero = {
   tagline:
     "Two friends crafting scroll-stopping video ads in After Effects. Through the noise, we make brands impossible to ignore.",
   // Ambient looping background clip for the lower hero. Swap for a real reel cut.
-  videoSrc: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+  videoSrc: 'https://videos.pexels.com/video-files/3582428/3582428-hd_1920_1080_24fps.mp4',
 }
 
 export const about = {
@@ -87,13 +87,42 @@ export const services: Service[] = [
 ]
 
 // Portrait 9:16 stills — tripled per row inside the component, not here.
+// Mixed themes on purpose: UGC filming, social/Meta ads, poster design, the
+// editing suite, and organic motion-graphics color — the range of work a
+// short-form ad studio actually touches.
 export const marqueeMedia: MediaItem[] = [
-  { src: 'https://picsum.photos/id/1015/540/960', alt: 'Motion ad still 1' },
-  { src: 'https://picsum.photos/id/1025/540/960', alt: 'Motion ad still 2' },
-  { src: 'https://picsum.photos/id/1035/540/960', alt: 'Motion ad still 3' },
-  { src: 'https://picsum.photos/id/1045/540/960', alt: 'Motion ad still 4' },
-  { src: 'https://picsum.photos/id/1055/540/960', alt: 'Motion ad still 5' },
-  { src: 'https://picsum.photos/id/1065/540/960', alt: 'Motion ad still 6' },
+  {
+    src: 'https://images.pexels.com/photos/6347899/pexels-photo-6347899.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+    alt: 'Creator filming a UGC-style vlog on her phone with a ring light',
+  },
+  {
+    src: 'https://images.pexels.com/photos/6963589/pexels-photo-6963589.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+    alt: 'Scrolling an Instagram feed on a smartphone',
+  },
+  {
+    src: 'https://images.pexels.com/photos/3964840/pexels-photo-3964840.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+    alt: 'Vivid multicolor advertising poster on a street billboard',
+  },
+  {
+    src: 'https://images.pexels.com/photos/8100060/pexels-photo-8100060.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+    alt: 'Editor working at a desktop with video editing software open',
+  },
+  {
+    src: 'https://images.pexels.com/photos/29706072/pexels-photo-29706072.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+    alt: 'Vibrant swirling liquid pattern, motion-graphics-style abstract color',
+  },
+  {
+    src: 'https://images.pexels.com/photos/16045125/pexels-photo-16045125.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+    alt: 'Instant camera lit with rainbow neon gradient light',
+  },
+  {
+    src: 'https://images.pexels.com/photos/32769415/pexels-photo-32769415.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+    alt: 'Cinematic golden-hour portrait, warm brand-film color grade',
+  },
+  {
+    src: 'https://images.pexels.com/photos/33206676/pexels-photo-33206676.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+    alt: 'Smartphone screen showing a grid of social media app icons',
+  },
 ]
 
 export type Project = {
@@ -109,9 +138,18 @@ export const projects: Project[] = [
     category: 'Client Spot',
     name: 'Nextlevel Studio',
     media: [
-      { src: 'https://picsum.photos/id/1074/540/960', alt: 'Nextlevel Studio frame 1' },
-      { src: 'https://picsum.photos/id/1084/540/960', alt: 'Nextlevel Studio frame 2' },
-      { src: 'https://picsum.photos/id/1080/540/960', alt: 'Nextlevel Studio frame 3' },
+      {
+        src: 'https://images.pexels.com/photos/12432856/pexels-photo-12432856.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Creator recording a vlog-style UGC ad in front of a mirror',
+      },
+      {
+        src: 'https://images.pexels.com/photos/6347558/pexels-photo-6347558.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Talking-to-camera influencer content moment',
+      },
+      {
+        src: 'https://images.pexels.com/photos/18610082/pexels-photo-18610082.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Hand holding a phone showing the Instagram app icon',
+      },
     ],
   },
   {
@@ -119,8 +157,18 @@ export const projects: Project[] = [
     category: 'Brand Film',
     name: 'Aura Identity',
     media: [
-      { src: 'https://picsum.photos/id/1011/540/960', alt: 'Aura Identity frame 1' },
-      { src: 'https://picsum.photos/id/1005/540/960', alt: 'Aura Identity frame 2' },
+      {
+        src: 'https://images.pexels.com/photos/30359546/pexels-photo-30359546.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Moody portrait bathed in warm golden light, cinematic brand-film grade',
+      },
+      {
+        src: 'https://images.pexels.com/photos/33026407/pexels-photo-33026407.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Silhouette against warm backlight, editorial fashion-film still',
+      },
+      {
+        src: 'https://images.pexels.com/photos/30794939/pexels-photo-30794939.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Silhouette against a vivid warm sunset sky',
+      },
     ],
   },
   {
@@ -128,10 +176,22 @@ export const projects: Project[] = [
     category: 'Product Launch',
     name: 'Solaris Digital',
     media: [
-      { src: 'https://picsum.photos/id/1039/540/960', alt: 'Solaris Digital frame 1' },
-      { src: 'https://picsum.photos/id/1043/540/960', alt: 'Solaris Digital frame 2' },
-      { src: 'https://picsum.photos/id/1052/540/960', alt: 'Solaris Digital frame 3' },
-      { src: 'https://picsum.photos/id/1059/540/960', alt: 'Solaris Digital frame 4' },
+      {
+        src: 'https://images.pexels.com/photos/6867267/pexels-photo-6867267.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Wireless earbuds glowing under vivid purple and magenta neon light',
+      },
+      {
+        src: 'https://images.pexels.com/photos/35976902/pexels-photo-35976902.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Minimalist cosmetic jar glowing under purple light on a concrete pedestal',
+      },
+      {
+        src: 'https://images.pexels.com/photos/17810098/pexels-photo-17810098.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Wireless earbuds case dramatically lit in red and blue',
+      },
+      {
+        src: 'https://images.pexels.com/photos/10600740/pexels-photo-10600740.jpeg?auto=compress&cs=tinysrgb&w=540&h=960&fit=crop',
+        alt: 'Bold collage wall of overlapping colorful campaign posters',
+      },
     ],
   },
 ]
