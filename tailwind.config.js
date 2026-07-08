@@ -5,6 +5,7 @@ export default {
       fontFamily: {
         serif: ['"Instrument Serif"', 'serif'],
         sans: ['Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
       colors: {
         ink: '#0C0C0C',

@@ -23,7 +23,7 @@ src/
     FadeIn.tsx         scroll-in fade/rise wrapper
     Magnet.tsx          magnetic hover wrapper (padding/strength props)
     AnimatedText.tsx    per-character scroll reveal for the About paragraph
-    VideoBackground.tsx manual-loop hero background video
+    FlyingCode.tsx       canvas hero background of drifting code snippets
     MediaTile.tsx        renders <video> for .mp4/.webm src, <img> otherwise
     ContactButton.tsx    mailto pill button
   sections/            the six page sections

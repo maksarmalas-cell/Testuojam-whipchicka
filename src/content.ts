@@ -38,8 +38,6 @@ export const nav = [
 export const hero = {
   tagline:
     "Two friends crafting scroll-stopping video ads in After Effects. Through the noise, we make brands impossible to ignore.",
-  // Ambient looping background clip for the lower hero. Swap for a real reel cut.
-  videoSrc: 'https://videos.pexels.com/video-files/3582428/3582428-hd_1920_1080_24fps.mp4',
 }
 
 export const about = {

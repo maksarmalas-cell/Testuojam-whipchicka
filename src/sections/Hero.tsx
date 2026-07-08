@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { brand, hero, nav } from '../content'
 import ContactButton from '../components/ContactButton'
-import VideoBackground from '../components/VideoBackground'
+import FlyingCode from '../components/FlyingCode'
 
 const container = {
   hidden: {},
@@ -51,7 +51,7 @@ export default function Hero() {
         </motion.div>
       </motion.div>
 
-      <VideoBackground src={hero.videoSrc} className="absolute inset-x-0 bottom-0 h-[45vh] w-full" />
+      <FlyingCode className="absolute inset-x-0 bottom-0 h-[45vh] w-full" />
     </section>
   )
 }
